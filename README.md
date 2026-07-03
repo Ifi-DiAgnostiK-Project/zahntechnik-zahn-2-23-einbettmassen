@@ -66,7 +66,7 @@ Fehler<!--style="color:red; font-weight:bolder;"--> beim Anmischen führen oftma
 
 <center>
 
-![Zahnarbeiter](assets/images/arbeiter_an_gebiss.jpg)<!-- style="width: 700px" -->
+![Nahaufnahme eines geöffneten Mundes mit sichtbaren Zähnen während einer zahnärztlichen Untersuchung.](assets/images/arbeiter_an_gebiss.jpg "Zahnärztliche Untersuchung mit Fokus auf Zähne und Mundraum. Bild von [marcofedermann via Pixabay](https://pixabay.com/photos/teeth-dentist-tooth-dental-mouth-6062743/), Pixabay Content License, veröffentlicht am 3. März 2021.")<!-- style="width: 700px" -->
 
 _Quelle: Pixabay, wir-sind-klein_
 
@@ -350,5 +350,5 @@ Für eine kleinere Arbeit werden 200<!--style="color:black; font-weight: bolder"
 
 
 <center>
-![Jubel](assets/images/colorfull_jumping.jpg "_Quelle: Pixabay, geralt_")
+![Bunte Silhouetten mehrerer springender Menschen vor weißem Hintergrund als Symbol für Freude, Spaß und Lebensfreude.](assets/images/colorfull_jumping.jpg "Farbige Silhouetten springender Menschen als Ausdruck von Freude und Spaß. Bild von [geralt via Pixabay](https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/), Pixabay Content License, veröffentlicht am 19. Januar 2019.")
 </center>
